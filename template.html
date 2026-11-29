@@ -166,15 +166,8 @@ footer{padding:26px 0 40px;font-size:14px;color:var(--muted)}
     <div class="kicker"><a href="https://github.com/DrewHoo/shopping-lookbook" target="_blank" rel="noopener">A shopping lookbook</a> · <span id="kickerTail"></span></div>
     <h1 id="h1"></h1>
     <p class="sub" id="sub"></p>
-    <nav class="pills" id="pills"></nav>
-    <div class="anchor">
-      <h3 id="picksH"></h3>
-      <p id="picksWhy"></p>
-      <div class="three" id="three"></div>
-    </div>
     <p class="legend" id="legend"></p>
     <div class="filters" id="filters" role="group" aria-label="Filter by price"><span class="lab">Price</span></div>
-    <div class="filters" id="whens" role="group" aria-label="Filter by kind"><span class="lab">Kind</span></div>
   </div>
 </header>
 
@@ -213,8 +206,6 @@ const disp = (u,w) => (u.includes('cdn.shopify.com')||u.includes('/cdn/shop/')) 
 function card(it){
   const imgs = (it.imgs||[]).map(u => ({full:u, d:disp(u,800), t:disp(u,120)}));
   const chips = [
-    it.star ? `<span class="chip star">${esc(COPY.star_chip||'★ He said yes')}</span>` : '',
-    it.named ? `<span class="chip kind">${esc(COPY.named_chip)}</span>` : '',
     it.price>150 ? `<span class="chip splurge">Splurge</span>` : '',
     ...(it.specs||[]).map(s=>`<span class="chip">${esc(s)}</span>`),
     ...(it.flags||[]).map(f=>`<span class="chip flag">${esc(f)}</span>`)
@@ -248,8 +239,6 @@ function render(){
   $('#kickerTail').textContent = COPY.kicker_tail;
   $('#h1').innerHTML = `<span class="tapeband">${esc(COPY.h1)}</span>`;
   $('#sub').textContent = COPY.sub;
-  $('#picksH').textContent = COPY.picks_h;
-  $('#picksWhy').textContent = COPY.picks_why;
   $('#legend').textContent = COPY.legend;
   $('#footer').textContent = COPY.footer;
 
@@ -264,21 +253,12 @@ function render(){
     </div></section>`;
   }).join('');
 
-  $('#pills').innerHTML = SECS.map(s=>`<a class="pill" href="#${s}">${esc(S[s]?.title)} · ${ITEMS.filter(i=>i.sec===s).length}</a>`).join('');
 
-  const by = id => ITEMS.find(i=>i.id===id);
-  $('#three').innerHTML = TOP.map(by).filter(Boolean).map(it=>`<a href="#card-${it.id}" data-jump="${it.id}">
-      ${it.imgs?.length?`<img src="${disp(it.imgs[0],160)}" alt="">`:'<span></span>'}
-      <div><b>${esc(it.short||it.name)}</b><span>${it.priceLabel?esc(it.priceLabel):money(it.price)}</span></div></a>`).join('');
 
   $('#filters').insertAdjacentHTML('beforeend', TIERS.map(([k,l,f])=>{
     const n = ITEMS.filter(i=>k==='all'||(!BOUGHT.includes(i.id)&&i.price!=null&&f(i.price))).length;
     return n ? `<button class="fchip" type="button" data-tier="${k}" aria-pressed="${k==='all'}">${l} · ${n}</button>` : '';
   }).join('') + (BOUGHT.length ? `<button class="fchip gotchip" type="button" data-tier="got" aria-pressed="false">✓ ${esc(COPY.got_filter)} · ${BOUGHT.length}</button>` : ''));
-  $('#whens').insertAdjacentHTML('beforeend', WHENS.map(([k,l])=>{
-    const n = ITEMS.filter(i=>k==='all'||(k==='star'?i.star:kindOf(i)===k)).length;
-    return n ? `<button class="fchip" type="button" data-when="${k}" aria-pressed="${k==='all'}">${esc((COPY.kinds||{})[k]||l)} · ${n}</button>` : '';
-  }).join(''));
 }
 
 /* price filter */

@@ -15,16 +15,6 @@
  "sub": "An AI agent built this Christmas list from a description of Drew. He has been through it and struck what he already owns or doesn’t want, so anything still here is fair game.",
  "meta_description": "A Christmas list an AI agent made for Drew: e-ink desk screens, Knipex pliers, small synthesizers, chart books and Swedish candy.",
  "og_line": "Drew’s Christmas list, as an agent made it",
- "picks_h": "Start with these",
- "picks_why": "The e-ink display was what he liked best in the first version of this list. It can show his own stats sites or an agent’s progress without glowing at him. The font club sends a new typeface each month to a man who builds websites, and the Knipex pliers wrench grips a nut flat on both sides at any size.",
- "named_chip": "Asked for",
- "star_chip": "★ He said yes",
- "kinds": {
-  "all": "Everything",
-  "named": "Asked for",
-  "idea": "Surprises",
-  "star": "★ He said yes"
- },
  "got_badge": "Bought",
  "got_note": "Already bought",
  "got_filter": "Already bought",
@@ -32,51 +22,51 @@
  "sections": {
   "warm": {
    "title": "Warm at the desk",
-   "intro": "He already has the heated blanket, the beanies and the gaiter, and anything bulkier gets in the way at a keyboard. So everything here is thin or needs no plug: the wool fingerless gloves he asked for, a merino layer, two hot water bottles and a neck wrap."
+   "intro": "Everything here is thin enough to type in or needs no plug. Fingerless gloves cover the backs of the hands and leave the fingertips bare for the keys, and merino is wool that stays warm when thin and doesn’t itch like a ski sweater. A hot water bottle filled from the kettle keeps a lap warm for a good part of the morning, and the flaxseed wrap does the same for the neck after a minute or two in the microwave."
   },
   "cup": {
    "title": "Hot coffee",
-   "intro": "Most steel mugs make coffee taste of metal. These are lined with ceramic or glass, starting with the Strova he asked for. The Stelton jug is here to look at, not to buy, and the glögg is for after the coffee."
+   "intro": "Coffee left in a plain steel mug picks up a faint taste of metal. Both mugs here are coated inside with ceramic, so the coffee tastes the way it did in the pot, and their steel walls keep it hot. The Stelton jug, a Danish design from 1977, is here to look at, and nobody has to buy it. Glögg is the hot spiced drink Swedes have at Christmas, and this bottle makes the alcohol-free kind."
   },
   "desk": {
    "title": "On the desk",
-   "intro": "He liked the e-ink display and the pixel clock best, so there are more things like them now, all of which his own scripts can drive. Three more are e-ink: a long, skinny strip he asked for, one on a lanyard and one that sticks to the back of his phone. There are also a stack light and a robot finger. After those come some dice, a hoodie and a book."
-  },
-  "read": {
-   "title": "Reading on paper",
-   "intro": "Quanta is free, so there is no subscription to give. Its new book imprint and its t-shirt shop come close, along with print magazines in the same spirit. For the Onion reader, there is the paper’s own store and other funny things that arrive by mail."
-  },
-  "charts": {
-   "title": "Charts and box scores",
-   "intro": "The Tufte book he asked for comes from Tufte’s own press. Around it are the chart-makers Tufte learned from, basketball drawn as maps, and two football books for the shelf above a man who builds college football sites."
-  },
-  "pencil": {
-   "title": "Pencils and paper",
-   "intro": "Staedtler sells no tin of 2B Lumographs, so the dozen he asked for come as singles. Next to them are the two Japanese rivals for a side-by-side, then a crank sharpener and Tufte’s graph paper."
-  },
-  "sore": {
-   "title": "Sore muscles, sweaty hands",
-   "intro": "His one foam roller handles the big muscles. These reach what it can’t, like forearms, the space between the shoulder blades and the hip flexors. Then there is heat, a liniment, bath salts and steam masks for eyes that look at a monitor all day. The chalk comes last because it belongs to the workout itself: it keeps his grip on the kettlebell during the swings."
-  },
-  "candy": {
-   "title": "Swedish candy",
-   "intro": "Pick-and-mix by the pound from the shops that import it, and the sweets Sweden only sells at Christmas. He doesn’t eat licorice, which in Sweden takes some care, so the cards say where to steer around it. Denmark and Finland, the neighbors, close it out."
-  },
-  "monthly": {
-   "title": "One a month",
-   "intro": "His Scentbird subscription sends a perfume he wouldn’t have picked, and over a year he learns what he likes. These do the same for typefaces, chocolate, pencils, coffee and magazines."
-  },
-  "klein": {
-   "title": "Pliers first",
-   "intro": "Knipex pliers were his favorites here, so they lead. Then come two sets of T-handle hex keys, the Klein set he asked for and a Wera set that answers his “or something better,” and a Japanese pair of pliers for ruined screws. He owns a great deal of Klein already, so the last six are Klein tools he doesn’t have yet."
+   "intro": "E-ink is the screen inside a Kindle: it reflects light like paper instead of glowing, and it holds its picture with the power off, so it can show the weather or a to-do list all day without pulling at the eye. Most of what follows is e-ink or a small grid of colored lights, and each can be told what to show with a few lines of code. Near the end are a set of dice with no best die, since whichever one a player takes, another beats it more often than not, and a hoodie printed with the tile found in 2023 that covers a floor without the pattern ever repeating."
   },
   "synth": {
    "title": "Small music machines",
-   "intro": "He asked for something toylike, named the Korg volca bass, and said he likes the small size for its own sake, travel or no travel. These are synthesizers, electronic instruments that make their sounds from scratch, and none is bigger than a paperback. All but the Kastle have a speaker built in. The Kastle needs headphones, which in a house with three kids may count in its favor."
+   "intro": "A synthesizer is an electronic instrument that builds its sounds from scratch, and none of these is bigger than a paperback. The pocket operators look like calculators, and the Stylophone is played by touching a metal pen to a metal keyboard, the way it has been since the 1960s. All but the Kastle have a speaker built in. The Kastle plays through headphones."
+  },
+  "read": {
+   "title": "Reading on paper",
+   "intro": "Quanta Magazine writes about math and physics for readers outside the field, and it is free online, so the way to give it is on paper: its new books and a shirt. The magazines after it arrive a few times a year and take their time. Delayed Gratification covers each quarter’s news three months late, on purpose. The Onion has been making up the news since 1988. Its own store sells the hoodie, and its founding editor has written the history of the paper."
+  },
+  "charts": {
+   "title": "Charts and box scores",
+   "intro": "Edward Tufte’s first book argues that every drop of ink on a chart should be showing data. Around it are older charts that still hold up, like Minard’s map of Napoleon’s army shrinking on the road to Moscow and Florence Nightingale’s diagrams of soldiers dying of disease. Kirk Goldsberry draws basketball as maps, and the two football books are for the shelf, one an encyclopedia and one an early attempt to measure the game with numbers."
+  },
+  "pencil": {
+   "title": "Pencils and paper",
+   "intro": "A 2B pencil is soft enough to write dark without pressing hard. Staedtler’s Lumograph comes from Germany, and the Hi-Uni and the Mono 100 are the top pencils from Mitsubishi and Tombow, Japan’s two big pencil makers, so three of each make a fair side-by-side. The crank sharpener clamps the pencil and feeds it in by itself, and Tufte’s graph paper has a grid faint enough to stay out of the way."
+  },
+  "sore": {
+   "title": "Sore muscles",
+   "intro": "A foam roller handles thighs and backs and is too big for most of what’s left. The R8 clamps around a thigh or calf and rolls both sides at once, and the Pso-Rite’s hard peak reaches the hip flexor, a muscle that sits deep in the front of the hip. After those come gentler things. There is a Chinese liniment that martial artists rub into bruises, Japanese bath salts that turn the tub milky like a hot spring, and eye masks that warm themselves once the packet is open."
+  },
+  "candy": {
+   "title": "Swedish candy",
+   "intro": "Swedes buy loose candy by weight from walls of bins, traditionally on Saturdays, and the American shops that import it sell it the same way. Salty licorice turns up in a lot of it, so the cards say where to steer around it. Polkagris is the red and white peppermint stick pulled by hand in the town of Gränna since the 1800s, and the wine gums near the end come from next door in Denmark."
+  },
+  "monthly": {
+   "title": "One a month",
+   "intro": "A subscription hands over things nobody would think to choose for themselves. A type designer sends a new typeface each month, and Stack sends a different independent magazine. Trade sends coffee from a different American roaster each time, and Blackwing’s pencils come four times a year, a limited edition each time."
+  },
+  "klein": {
+   "title": "Pliers first",
+   "intro": "A Knipex pliers wrench has smooth, parallel jaws that close flat on both sides of a nut, so it holds without chewing the corners the way an adjustable wrench can. The Cobra is its toothy cousin, made to bite into pipe and other round things. Everything after the pliers comes from Klein, which has made tools for American electricians since 1857. There are scissors with notches for stripping wire, a T-handle bit set, an infrared thermometer, a thermal camera that plugs into a phone, and canvas and leather bags to carry the lot."
   }
  },
  "notes": {
-  "m33glove": "The gloves he asked for. His fingertips stay bare on the keys while the backs of his hands, which get cold first, stay covered all day.",
+  "m33glove": "Thin merino gloves with the fingers cut short. His fingertips stay bare on the keys while the backs of his hands, which get cold first, stay covered all day.",
   "yutanpo": "Fill it from the kettle in the morning and it sits on his lap under the heated blanket. Nothing to plug in, and nothing to hum on a call.",
   "longbottle": "Twice the length of the usual bottle, so the heat runs from one knee to the other. Fill it from the kettle before the first call of the day.",
   "chocorua": "Merino keeps him warm without bulk, so it vanishes under a hoodie on camera. It is the layer that lets the heated blanket come off his shoulders now and then.",
@@ -110,7 +100,7 @@
   "dg": "The deliberately slow magazine: it waits until a story has finished happening before it writes about it. Its charts get whole pages, which a man who makes charts will notice.",
   "q2600": "Written by people who enjoy breaking systems, about how they break. He spends his days telling software what to do, so he gets to read it from the other side.",
   "onionstory": "The Onion started as a free student paper in Madison, Wisconsin. This is how it got from there to his mailbox, told by an editor who was there.",
-  "vdqi": "Edward Tufte publishes his own books so nothing comes between the charts and the page. This is the one he asked for, the book that made “chartjunk” a word.",
+  "vdqi": "Edward Tufte publishes his own books so nothing comes between the charts and the page. This is the book that made “chartjunk” a word.",
   "tufte5": "If he already owns one, the rest still have somewhere to go: Envisioning Information, Visual Explanations, Beautiful Evidence and Seeing With Fresh Eyes fill out the shelf.",
   "minard": "Tufte called this about the best statistical graphic ever drawn: Napoleon’s army, a wide band on the way to Moscow and a thin black line on the way home.",
   "cyclogram": "A Soviet cosmonaut kept his diary in orbit as hand-drawn charts instead of words. It is the work of a man with time on his hands, and it needs a long wall.",
@@ -122,7 +112,7 @@
   "minardsys": "Everyone knows Minard for one map of a retreat. He drew dozens of others, mostly of freight and goods moving across Europe, and they are just as strange and just as clear.",
   "hoopatlas": "Goldsberry draws the league as maps of where shots come from. A good book to leave open beside a stats site in progress.",
   "iwt": "After Tufte, he will want to make something of his own. RJ Andrews wrote the working guide for that evening, and it reads like a sketchbook.",
-  "lumograph": "The pencils he asked for. They come loose, a dozen of the same soft grade, which suits a mug on the desk better than a tin would.",
+  "lumograph": "They come loose, a dozen of the same soft grade, which suits a mug on the desk better than a tin would.",
   "flight": "Japan’s two big pencil makers have been competing with Staedtler for decades. Three of each, laid next to the Lumographs, lets him decide who is right.",
   "angel5": "A crank sharpener built like a small machine tool. Soft 2B pencils go dull fast, and this one brings them back in a few turns.",
   "graphpaper": "Tufte’s own graph paper, with a grid faint enough to disappear under the drawing. Sketch the chart here first, then build it.",
@@ -173,7 +163,7 @@
   "toolbag": "He already has a Klein tool bag. He likes this one anyway, so it stays, for the handful of tools that travel from room to room.",
   "badger": "A name badge on a lanyard, with a small e-ink screen and wifi inside. He can program it to show his name, or how an agent is getting on, and the screen keeps showing it even with the power off.",
   "x4pro": "An e-reader small enough to ride on the back of his phone, held there by magnets, so a book goes wherever the phone goes. The firmware is unlocked, which means he can put his own software on it. He will.",
-  "volcabass": "The one he asked for by name. A bass synthesizer about the size of a paperback, with a row of sixteen buttons that each hold one note of a looping bass line. It has its own speaker, so it plays with nothing else plugged in.",
+  "volcabass": "A bass synthesizer about the size of a paperback, with a row of sixteen buttons that each hold one note of a looping bass line. It has its own speaker, so it plays with nothing else plugged in.",
   "po33": "A calculator-size sampler that records sounds through its own microphone and plays them back as drums or a tune. A kid saying “no” makes a fine first sample. The silicone case keeps the bare circuit board safe from all three kids.",
   "po20": "The same calculator-size board, loaded with the bleeps of old arcade games and a sequencer for arranging them into songs. Sixteen sounds and sixteen effects is a lot for something this thin. The silicone case goes on this one too.",
   "monotron": "A Korg synth a little smaller than a phone. He plays it by sliding a finger along a ribbon, and the delay makes each note trail off in echoes. It runs on two AAA batteries and fits in a jacket pocket.",
@@ -181,8 +171,9 @@
   "kastle": "A palm-size synth with no keys at all. He makes sounds by plugging short cables between its sockets, and moving one cable changes everything, often in ways nobody planned. It has no speaker, so it needs headphones.",
   "kleinth": "He asked for this one. Allen keys with a cross handle like a screwdriver’s, ball ends that turn a screw from an angle, and a metal stand that keeps all eight sizes in order on the bench.",
   "wera454": "This is the “something better” he left room for. The tip of each key grips the screw, so the screw stays on the key instead of dropping into the back of a cabinet. The rack stands on the bench or hangs on the wall.",
-  "crowpanel": "A strip of e-ink five and a half inches long and not quite two tall, sized to sit under the monitor and show one line, like last night’s score or whether a website update went live. He picked this one out himself.",
-  "wave1085": "Ten inches of e-ink in red, yellow, black and white, shipped from China as a bare screen on a ribbon cable. It plugs into a Raspberry Pi, a credit-card-size computer he’d supply, and he’d make the frame. The smaller strip is the easier present."
+  "crowpanel": "A strip of e-ink five and a half inches long and not quite two tall, sized to sit under the monitor and show one line, like last night’s score or whether a website update went live.",
+  "wave1085": "Ten inches of e-ink in red, yellow, black and white, shipped from China as a bare screen on a ribbon cable. It plugs into a Raspberry Pi, a credit-card-size computer he’d supply, and he’d make the frame. The smaller strip is the easier present.",
+  "kleinratchet": "A screwdriver whose handle is a crossbar, so the palm pushes while the hand turns, and it ratchets, so he never lets go. A magnet in the barrel holds the bit and the screw. The 21 bits are made to survive an impact driver."
  },
  "footer": "A personal page, not affiliated with any shop and with no affiliate links, checked November 28, 2026.",
  "index_note": "This one is my own Christmas list. I had an agent build it from a description of me, in a fresh context so it wouldn’t zero in on everything it already knew about me. Then I struck what I had or didn’t want, and it found replacements."
