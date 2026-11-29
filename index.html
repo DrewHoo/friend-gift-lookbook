@@ -98,7 +98,7 @@ section.dark .sec-head .count{color:var(--tape)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:20px}
 .card{background:var(--card);color:var(--ink);border:1.5px solid var(--ink);display:flex;flex-direction:column;position:relative}
 .card.sel{outline:3px solid var(--blue);outline-offset:-1px}
-.card[hidden]{display:none}
+.card[hidden]{display:none!important}
 .got{position:absolute;top:10px;right:10px;z-index:2;background:var(--ok-bg);color:var(--ok);font:600 12.5px "IBM Plex Mono",monospace;padding:2px 8px;border:1.5px solid var(--ok)}
 .card.bought{background:#f1ede3}
 .card.bought .media{opacity:.6;filter:grayscale(.6)}
@@ -394,6 +394,7 @@ function applyTier(k,w){
     });
     $('[data-count]',s).textContent = n + (n===1?' pick':' picks');
     $('.empty',s).hidden = n>0;
+    s.hidden = n===0;   // a section with nothing under the filter drops out, so a filtered list is short
   });
 }
 
