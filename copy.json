@@ -40,7 +40,7 @@
   },
   "desk": {
    "title": "On the desk",
-   "intro": "He liked the e-ink display and the pixel clock best, so there are more things like them now: small screens, a stack light and a robot finger, all of which his own scripts can drive. Two of the new screens are e-ink in other shapes, one on a lanyard and one that sticks to the back of his phone. After those come some dice, a hoodie and a book."
+   "intro": "He liked the e-ink display and the pixel clock best, so there are more things like them now, all of which his own scripts can drive. Four more are e-ink: two long, skinny screens he asked for (one ready to plug in, one he would have to build), one on a lanyard and one that sticks to the back of his phone. There are also a stack light and a robot finger. After those come some dice, a hoodie and a book."
   },
   "read": {
    "title": "Reading on paper",
@@ -180,7 +180,9 @@
   "stylophone": "The Stylophone was the 1960s British instrument you play by touching a stylus, a small pen, to its keyboard. The Gen X-2 is the grown-up version, with knobs that shape the sound and add an echo.",
   "kastle": "A palm-size synth with no keys at all. He makes sounds by plugging short cables between its sockets, and moving one cable changes everything, often in ways nobody planned. It has no speaker, so it needs headphones.",
   "kleinth": "He asked for this one. Allen keys with a cross handle like a screwdriver’s, ball ends that turn a screw from an angle, and a metal stand that keeps all eight sizes in order on the bench.",
-  "wera454": "This is the “something better” he left room for. The tip of each key grips the screw, so the screw stays on the key instead of dropping into the back of a cabinet. The rack stands on the bench or hangs on the wall."
+  "wera454": "This is the “something better” he left room for. The tip of each key grips the screw, so the screw stays on the key instead of dropping into the back of a cabinet. The rack stands on the bench or hangs on the wall.",
+  "crowpanel": "A strip of e-ink five and a half inches long and not quite two tall, sized to sit under the monitor and show one line, like last night’s score or whether a website update went live. He picked this one out himself.",
+  "wave1085": "Ten inches of e-ink in red, yellow, black and white, shipped from China as a bare screen on a ribbon cable. It plugs into a Raspberry Pi, a credit-card-size computer he’d supply, and he’d make the frame. The smaller strip is the easier present."
  },
  "footer": "A personal page, not affiliated with any shop and with no affiliate links, checked November 28, 2026.",
  "index_note": "This one is my own Christmas list. I had an agent build it from a description of me, in a fresh context so it wouldn’t zero in on everything it already knew about me. Then I struck what I had or didn’t want, and it found replacements."
