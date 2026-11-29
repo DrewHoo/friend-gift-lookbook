@@ -13,7 +13,7 @@
  "h1": "Drew’s agent-created Christmas list",
  "kicker_tail": "Christmas 2026, for Drew",
  "sub": "An AI agent built this Christmas list from a description of Drew. He has been through it and struck what he already owns or doesn’t want, so anything still here is fair game.",
- "meta_description": "A Christmas list an AI agent made for Drew: e-ink desk screens, Knipex pliers, chart books, Swedish candy and a 16 kg kettlebell.",
+ "meta_description": "A Christmas list an AI agent made for Drew: e-ink desk screens, Knipex pliers, small synthesizers, chart books and Swedish candy.",
  "og_line": "Drew’s Christmas list, as an agent made it",
  "picks_h": "Start with these",
  "picks_why": "The e-ink display was what he liked best in the first version of this list. It can show his own stats sites or an agent’s progress without glowing at him. The font club sends a new typeface each month to a man who builds websites, and the Knipex pliers wrench grips a nut flat on both sides at any size.",
@@ -32,7 +32,7 @@
  "sections": {
   "warm": {
    "title": "Warm at the desk",
-   "intro": "He already has the heated blanket, the beanies and the gaiter, and anything bulkier gets in the way at a keyboard. Everything here is thin or unplugged: the wool fingerless gloves he asked for, a merino layer, two hot water bottles, a neck wrap and a cover for the chair."
+   "intro": "He already has the heated blanket, the beanies and the gaiter, and anything bulkier gets in the way at a keyboard. So everything here is thin or needs no plug: the wool fingerless gloves he asked for, a merino layer, two hot water bottles and a neck wrap."
   },
   "cup": {
    "title": "Hot coffee",
@@ -40,7 +40,7 @@
   },
   "desk": {
    "title": "On the desk",
-   "intro": "He liked the e-ink display and the pixel clock best, so there are more things like them now: small screens, a stack light and a robot finger, all of which his own scripts can drive. After those come a top to spin while an agent works, some dice, a hoodie and a book."
+   "intro": "He liked the e-ink display and the pixel clock best, so there are more things like them now: small screens, a stack light and a robot finger, all of which his own scripts can drive. Two of the new screens are e-ink in other shapes, one on a lanyard and one that sticks to the back of his phone. After those come some dice, a hoodie and a book."
   },
   "read": {
    "title": "Reading on paper",
@@ -55,12 +55,8 @@
    "intro": "Staedtler sells no tin of 2B Lumographs, so the dozen he asked for come as singles. Next to them are the two Japanese rivals for a side-by-side, then a crank sharpener and Tufte’s graph paper."
   },
   "sore": {
-   "title": "For sore muscles",
-   "intro": "His one foam roller handles the big muscles. These reach what it can’t, like forearms, the space between the shoulder blades and the hip flexors. Then there is heat, a liniment, bath salts and steam masks for eyes that look at a monitor all day."
-  },
-  "iron": {
-   "title": "The kettlebell",
-   "intro": "Drew asked for a hollow-core 16 kg competition bell. A competition bell is the same size at every weight, so a light one has to be partly empty, and cheap ones are a shell packed with filler that can shift. These three are cast in one piece with nothing loose inside. Then there is chalk."
+   "title": "Sore muscles, sweaty hands",
+   "intro": "His one foam roller handles the big muscles. These reach what it can’t, like forearms, the space between the shoulder blades and the hip flexors. Then there is heat, a liniment, bath salts and steam masks for eyes that look at a monitor all day. The chalk comes last because it belongs to the workout itself: it keeps his grip on the kettlebell during the swings."
   },
   "candy": {
    "title": "Swedish candy",
@@ -71,8 +67,12 @@
    "intro": "His Scentbird subscription sends a perfume he wouldn’t have picked, and over a year he learns what he likes. These do the same for typefaces, chocolate, pencils, coffee and magazines."
   },
   "klein": {
-   "title": "Klein, both kinds",
-   "intro": "Knipex leads, then a Japanese screw extractor, a small Wera ratchet and Swiss hex keys, then the Klein tools he doesn’t own yet. The other Klein, Felix Klein’s one-sided bottle, comes in glass and in knitted wool from Cliff Stoll."
+   "title": "Pliers first",
+   "intro": "Knipex pliers were his favorites here, so they lead. Then come two sets of T-handle hex keys, the Klein set he asked for and a Wera set that answers his “or something better,” and a Japanese pair of pliers for ruined screws. He owns a great deal of Klein already, so the last six are Klein tools he doesn’t have yet."
+  },
+  "synth": {
+   "title": "Small music machines",
+   "intro": "He asked for something toylike, named the Korg volca bass, and said he likes the small size for its own sake, travel or no travel. These are synthesizers, electronic instruments that make their sounds from scratch, and none is bigger than a paperback. All but the Kastle have a speaker built in. The Kastle needs headphones, which in a house with three kids may count in its favor."
   }
  },
  "notes": {
@@ -170,7 +170,17 @@
   "scissors": "Of everything in this section, the tool he will reach for most, mostly on packages and the plastic they come in.",
   "ir1": "Point it around a cold office and it gives a number for every surface. He will find out which wall is the problem and probably chart it.",
   "thermal": "Drafts show up on his phone screen as streaks of cold color. It is the expensive answer to why his feet are always cold.",
-  "toolbag": "He already has a Klein tool bag. He likes this one anyway, so it stays, for the handful of tools that travel from room to room."
+  "toolbag": "He already has a Klein tool bag. He likes this one anyway, so it stays, for the handful of tools that travel from room to room.",
+  "badger": "A name badge on a lanyard, with a small e-ink screen and wifi inside. He can program it to show his name, or how an agent is getting on, and the screen keeps showing it even with the power off.",
+  "x4pro": "An e-reader small enough to ride on the back of his phone, held there by magnets, so a book goes wherever the phone goes. The firmware is unlocked, which means he can put his own software on it. He will.",
+  "volcabass": "The one he asked for by name. A bass synthesizer about the size of a paperback, with a row of sixteen buttons that each hold one note of a looping bass line. It has its own speaker, so it plays with nothing else plugged in.",
+  "po33": "A calculator-size sampler that records sounds through its own microphone and plays them back as drums or a tune. A kid saying “no” makes a fine first sample. The silicone case keeps the bare circuit board safe from all three kids.",
+  "po20": "The same calculator-size board, loaded with the bleeps of old arcade games and a sequencer for arranging them into songs. Sixteen sounds and sixteen effects is a lot for something this thin. The silicone case goes on this one too.",
+  "monotron": "A Korg synth a little smaller than a phone. He plays it by sliding a finger along a ribbon, and the delay makes each note trail off in echoes. It runs on two AAA batteries and fits in a jacket pocket.",
+  "stylophone": "The Stylophone was the 1960s British instrument you play by touching a stylus, a small pen, to its keyboard. The Gen X-2 is the grown-up version, with knobs that shape the sound and add an echo.",
+  "kastle": "A palm-size synth with no keys at all. He makes sounds by plugging short cables between its sockets, and moving one cable changes everything, often in ways nobody planned. It has no speaker, so it needs headphones.",
+  "kleinth": "He asked for this one. Allen keys with a cross handle like a screwdriver’s, ball ends that turn a screw from an angle, and a metal stand that keeps all eight sizes in order on the bench.",
+  "wera454": "This is the “something better” he left room for. The tip of each key grips the screw, so the screw stays on the key instead of dropping into the back of a cabinet. The rack stands on the bench or hangs on the wall."
  },
  "footer": "A personal page, not affiliated with any shop and with no affiliate links, checked November 28, 2026.",
  "index_note": "This one is my own Christmas list. I had an agent build it from a description of me, in a fresh context so it wouldn’t zero in on everything it already knew about me. Then I struck what I had or didn’t want, and it found replacements."

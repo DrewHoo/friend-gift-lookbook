@@ -85,7 +85,7 @@ section{padding:44px 0 40px}
 #charts{background:#f6f3ea;background-image:linear-gradient(#e2ddcf 1px,transparent 1px),linear-gradient(90deg,#e2ddcf 1px,transparent 1px);background-size:28px 28px}
 #pencil{background:#dfe3da}
 #sore{background:#dbe8e3}
-#iron{background:#22282c}
+#synth{background:#22282c radial-gradient(circle,#3b464c 2px,transparent 2.6px) 0 0/28px 28px}
 #candy{background:#f6d6dc}
 #monthly{background:#e4ddee}
 #klein{background:#f0b63a}
@@ -195,7 +195,7 @@ footer{padding:26px 0 40px;font-size:14px;color:var(--muted)}
 <script>
 /*DATA*/
 const COPY = /*COPY*/;
-const DARK = new Set(['warm','iron']);
+const DARK = new Set(['warm','synth']);
 const TIERS = [['all','All',()=>true],['u25','Under $25',p=>p<25],['u75','$25 to $75',p=>p>=25&&p<=75],['u150','$75 to $150',p=>p>75&&p<=150],['big','Splurges',p=>p>150]];
 const WHENS = [['all','Everything'],['named','He named it'],['idea','Ideas from there'],['star','★ He said yes']];
 const kindOf = it => it.named ? 'named' : 'idea';
