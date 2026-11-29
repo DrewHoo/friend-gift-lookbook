@@ -135,6 +135,27 @@ section.dark .sec-head .count{color:var(--tape)}
 .buy.alt{background:transparent;color:var(--ink);flex:0 1 auto}
 .add{flex:0 0 auto;font:600 13px Inter,sans-serif;border:1.5px solid var(--blue);color:var(--blue);background:transparent;padding:10px 12px;cursor:pointer;touch-action:manipulation}
 .card.sel .add{background:var(--blue);color:#fff}
+.more{display:none}
+
+/* phones: every card starts as a short row (picture, name, price) and opens on tap */
+@media (max-width:600px){
+  section{padding:30px 0 26px}
+  .intro{font-size:15px;margin-bottom:16px}
+  .grid{grid-template-columns:1fr;gap:8px}
+  .more{display:block;font:500 12px "IBM Plex Mono",monospace;color:var(--muted);background:none;border:0;padding:0;text-align:left;cursor:pointer;touch-action:manipulation}
+  .card.open .more{order:99;text-align:center;color:var(--ink);border:1.5px solid var(--hair);padding:9px 12px;margin-top:2px}
+  .card:not(.open){display:grid;grid-template-columns:104px 1fr;cursor:pointer}
+  .card:not(.open) .media{border-bottom:0;border-right:1.5px solid var(--ink);display:flex;align-items:center}
+  .card:not(.open) .main{width:104px;height:104px;aspect-ratio:auto;cursor:pointer}
+  .card:not(.open) .noimg{width:104px;height:100%;min-height:104px;aspect-ratio:auto;font-size:13px;padding:6px}
+  .card:not(.open) .thumbs,.card:not(.open) .variant,.card:not(.open) .chips,.card:not(.open) .note,
+  .card:not(.open) .rating,.card:not(.open) .actions{display:none}
+  .card:not(.open) .body{padding:9px 12px;gap:3px;justify-content:center;min-width:0}
+  .card:not(.open) h3{font-size:16px}
+  .card:not(.open) .shop{font-size:10.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .card:not(.open) .rank{top:5px;left:5px;font-size:10.5px;padding:0 5px}
+  .card:not(.open) .got{top:auto;bottom:6px;right:6px;font-size:11px}
+}
 
 /* cut list */
 .cutlist{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:0 28px;margin:0;padding:0;list-style:none}
@@ -222,6 +243,7 @@ function card(it){
       <div class="shop">${it.brand===it.via?esc(it.brand):esc(it.brand)+' · '+esc(it.via)}</div>
       <div><h3>${esc(it.name)}</h3>${it.variant?`<div class="variant">${esc(it.variant)}</div>`:''}</div>
       <div class="price">${it.priceLabel?esc(it.priceLabel):money(it.price)}${it.priceNote?` <small>${esc(it.priceNote)}</small>`:''}</div>
+      <button class="more" type="button" aria-expanded="false">Details ▾</button>
       <div class="chips">${chips}</div>
       <p class="note">${esc((COPY.notes||{})[it.id]||'')}</p>
       ${it.rating?`<div class="rating">${esc(it.rating)}</div>`:''}
@@ -295,6 +317,14 @@ function tally(){
   });
 }
 
+/* phones: cards open and close */
+const PHONE = matchMedia('(max-width:600px)');
+function openCard(c, on){
+  c.classList.toggle('open', on);
+  const b = $('.more',c); b.setAttribute('aria-expanded', on); b.textContent = on ? 'Close ▴' : 'Details ▾';
+  if (!on) c.scrollIntoView({block:'nearest'});
+}
+
 document.addEventListener('click', e=>{
   const fc = e.target.closest('.fchip'); if (fc){ applyTier(fc.dataset.tier, fc.dataset.when); return; }
   const j = e.target.closest('[data-jump]');
@@ -302,6 +332,10 @@ document.addEventListener('click', e=>{
   const add = e.target.closest('.add');
   if (add){ const id = add.closest('.card').dataset.id; SEL.has(id)?SEL.delete(id):SEL.add(id); save(); tally(); return; }
   if (e.target.closest('#tallyClear')){ SEL.clear(); save(); tally(); return; }
+  const more = e.target.closest('.more');
+  if (more){ openCard(more.closest('.card'), !more.closest('.card').classList.contains('open')); return; }
+  const shut = e.target.closest('.card:not(.open)');
+  if (shut && PHONE.matches && !e.target.closest('a,button')){ openCard(shut, true); return; }
   const th = e.target.closest('.thumbs img');
   if (th){ const card = th.closest('.card'); const m = $('.main',card); m.src = th.dataset.disp; m.dataset.full = th.dataset.full;
     card.querySelectorAll('.thumbs img').forEach(t=>t.classList.toggle('on', t===th)); return; }
