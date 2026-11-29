@@ -62,7 +62,7 @@
   },
   "klein": {
    "title": "Pliers first",
-   "intro": "A Knipex pliers wrench has smooth, parallel jaws that close flat on both sides of a nut, so it holds without chewing the corners the way an adjustable wrench can. The Cobra is its toothy cousin, made to bite into pipe and other round things. Everything after the pliers comes from Klein, which has made tools for American electricians since 1857. There are scissors with notches for stripping wire, a T-handle bit set, an infrared thermometer, a thermal camera that plugs into a phone, and canvas and leather bags to carry the lot."
+   "intro": "A Knipex pliers wrench has smooth, parallel jaws that close flat on both sides of a nut, so it holds without chewing the corners the way an adjustable wrench can. The Cobra is its toothy cousin, made to bite into pipe and other round things. Everything after the pliers, until the last two cards, comes from Klein, which has made tools for American electricians since 1857. There are scissors with notches for stripping wire, a T-handle bit set, an infrared thermometer, a thermal camera that plugs into a phone, and canvas and leather bags to carry the lot. The last two are pliers of a kind, sized for toenails, and they are forged from hot steel where the clipper in most bathrooms is pressed out of sheet."
   }
  },
  "notes": {
@@ -173,7 +173,9 @@
   "wera454": "This is the “something better” he left room for. The tip of each key grips the screw, so the screw stays on the key instead of dropping into the back of a cabinet. The rack stands on the bench or hangs on the wall.",
   "crowpanel": "A strip of e-ink five and a half inches long and not quite two tall. It is sized to sit under a monitor and show one line, like last night’s score or whether a website update went live.",
   "wave1085": "Ten inches of e-ink in red, yellow, black and white, shipped from China as a bare screen on a ribbon cable. It plugs into a Raspberry Pi, a credit-card-size computer he’d supply, and he’d make the frame. The smaller strip is the easier present.",
-  "kleinratchet": "A screwdriver whose handle is a crossbar, so the palm pushes while the hand turns, and it ratchets, so the hand never lets go. A magnet keeps the screw on the bit. The 21 bits are made to survive the hammering of an impact driver."
+  "kleinratchet": "A screwdriver whose handle is a crossbar, so the palm pushes while the hand turns, and it ratchets, so the hand never lets go. A magnet keeps the screw on the bit. The 21 bits are made to survive the hammering of an impact driver.",
+  "suwadafoot": "A nipper is built like a small pair of pliers, with two handles and a spring, and this one has straight edges for toenails. Suwada, a maker in Sanjo, Japan, since 1926, forges it from steel rod under 400 tons of pressure, keeps about 30 percent of the forging, and fits the two blades to each other by hand. The edges meet cleanly enough that a file is generally unnecessary afterward, and Suwada will resharpen them when they dull.",
+  "solingenclip": "The same plier shape at a fraction of the cost, with a wide jaw for thick nails and a hooked catch that holds it shut in the drawer. The carbon steel is hot forged and hardened, and the blades are shaped and sharpened by hand in Solingen, the German town known for blades. It works in either hand."
  },
  "footer": "A personal page, not affiliated with any shop and with no affiliate links, checked November 28, 2026.",
  "index_note": "This one is my own Christmas list. I had an agent build it from a description of me, in a fresh context so it wouldn’t zero in on everything it already knew about me. Then I struck what I had or didn’t want, and it found replacements."
