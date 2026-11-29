@@ -11,7 +11,7 @@ const words = copy.h1.split(' '); const lines = []; let cur = '';
 for (const w of words) { if ((cur + ' ' + w).trim().length > 17) { lines.push(cur.trim()); cur = w; } else cur += ' ' + w; }
 lines.push(cur.trim());
 
-const KEYS = ['warm','cup','desk','read','charts','pencil','sore','iron','candy','scent','klein'];
+const KEYS = ['warm','cup','desk','read','charts','pencil','sore','iron','candy','monthly','klein'];
 const secs = KEYS.map(k => copy.sections[k].title);
 const INK = '#1d2930', PAPER = '#f1ede4', MUTED = '#59646a';
 const C = ['#c2491d', '#f0a81c', '#23405a'];

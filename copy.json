@@ -1,27 +1,29 @@
 {
  "title_options": [
-  "Christmas gifts for a man who works in a beanie",
-  "Gifts for a cold office, sore arms and Swedish candy",
-  "Christmas gifts for a programmer with cold hands"
+  "Drew’s agent-created Christmas list",
+  "A Christmas list an agent made for Drew",
+  "What an agent thinks Drew wants for Christmas"
  ],
- "title": "Christmas gifts for a man who works in a beanie",
+ "title": "Drew’s agent-created Christmas list",
  "h1_options": [
-  "He works in a beanie",
-  "Cold hands, sore forearms",
-  "Gifts for a cold desk"
+  "Drew’s agent-created Christmas list",
+  "A Christmas list Drew didn’t write",
+  "What the agent thinks Drew wants"
  ],
- "h1": "He works in a beanie",
- "kicker_tail": "Christmas, for a friend",
- "sub": "Gifts for a friend who builds software from a cold home office. Warm things, desk things, books on paper, Swedish candy, a kettlebell and a few Klein bottles.",
- "meta_description": "Christmas gift ideas for a man who codes in a cold home office: warm gear, desk gadgets, chart books, Swedish candy, kettlebells and Klein bottles.",
- "og_line": "Gifts for a man who works in a beanie",
- "picks_h": "Start here",
- "picks_why": "The Klein bottle hat is a pun he will get at once and a hat he will wear on every call. The e-ink display turns his own stats sites into something that sits on the desk. The forearm massager reaches the soreness kettlebells and keyboards leave behind, where his foam roller can’t.",
- "named_chip": "Safe bet",
+ "h1": "Drew’s agent-created Christmas list",
+ "kicker_tail": "Christmas 2026, for Drew",
+ "sub": "An AI agent built this Christmas list from a description of Drew. He has been through it and struck what he already owns or doesn’t want, so anything still here is fair game.",
+ "meta_description": "A Christmas list an AI agent made for Drew: e-ink desk screens, Knipex pliers, chart books, Swedish candy and a 16 kg kettlebell.",
+ "og_line": "Drew’s Christmas list, as an agent made it",
+ "picks_h": "Start with these",
+ "picks_why": "The e-ink display was what he liked best in the first version of this list. It can show his own stats sites or an agent’s progress without glowing at him. The font club sends a new typeface each month to a man who builds websites, and the Knipex pliers wrench grips a nut flat on both sides at any size.",
+ "named_chip": "Asked for",
+ "star_chip": "★ He said yes",
  "kinds": {
   "all": "Everything",
-  "named": "Safe bets",
-  "idea": "Surprises"
+  "named": "Asked for",
+  "idea": "Surprises",
+  "star": "★ He said yes"
  },
  "got_badge": "Bought",
  "got_note": "Already bought",
@@ -30,15 +32,15 @@
  "sections": {
   "warm": {
    "title": "Warm at the desk",
-   "intro": "He already has the heated blanket, the beanies and the gaiter. These warm what is still cold: hands on the keyboard, feet under the desk, a back against the chair. The wool fingerless gloves were suggested by name."
+   "intro": "He already has the heated blanket, the beanies and the gaiter, and anything bulkier gets in the way at a keyboard. Everything here is thin or unplugged: the wool fingerless gloves he asked for, a merino layer, two hot water bottles, a neck wrap and a cover for the chair."
   },
   "cup": {
    "title": "Hot coffee",
-   "intro": "A long session outlasts an ordinary mug. Everything here keeps coffee hot without the metal taste of a steel thermos, and the Strova is the one suggested by name."
+   "intro": "Most steel mugs make coffee taste of metal. These are lined with ceramic or glass, starting with the Strova he asked for. The Stelton jug is here to look at, not to buy, and the glögg is for after the coffee."
   },
   "desk": {
    "title": "On the desk",
-   "intro": "He spends his days watching software agents work and his evenings on sports numbers. Here are small screens he can program to show a score or a build, keys for telling an agent yes, dice that break intuition and a top for the minute an agent takes."
+   "intro": "He liked the e-ink display and the pixel clock best, so there are more things like them now: small screens, a stack light and a robot finger, all of which his own scripts can drive. After those come a top to spin while an agent works, some dice, a hoodie and a book."
   },
   "read": {
    "title": "Reading on paper",
@@ -46,11 +48,11 @@
   },
   "charts": {
    "title": "Charts and box scores",
-   "intro": "The Tufte book suggested by name comes from Tufte’s own press. Around it are the chart-makers Tufte learned from, and sports numbers turned into objects: maps, a scorebook and a baseball game where every card is a stat line."
+   "intro": "The Tufte book he asked for comes from Tufte’s own press. Around it are the chart-makers Tufte learned from, basketball drawn as maps, and two football books for the shelf above a man who builds college football sites."
   },
   "pencil": {
    "title": "Pencils and paper",
-   "intro": "Staedtler sells no tin of 2B Lumographs, so the set is twelve singles. Next to them are the two Japanese rivals for a side-by-side, then a sharpener, an eraser and paper."
+   "intro": "Staedtler sells no tin of 2B Lumographs, so the dozen he asked for come as singles. Next to them are the two Japanese rivals for a side-by-side, then a crank sharpener and Tufte’s graph paper."
   },
   "sore": {
    "title": "For sore muscles",
@@ -58,39 +60,40 @@
   },
   "iron": {
    "title": "The kettlebell",
-   "intro": "A competition bell is the same size at every weight, so a 16 kg one has to be partly empty. Cheap ones are a shell packed with filler and welded shut, and the filler can shift. These three are cast in one piece with nothing loose inside, followed by a few things that go with a bell."
+   "intro": "Drew asked for a hollow-core 16 kg competition bell. A competition bell is the same size at every weight, so a light one has to be partly empty, and cheap ones are a shell packed with filler that can shift. These three are cast in one piece with nothing loose inside. Then there is chalk."
   },
   "candy": {
    "title": "Swedish candy",
-   "intro": "Pick-and-mix by the pound from the shops that import it, the sweets Sweden only sells at Christmas, and a way up the salty-licorice ladder. Denmark and Iceland, the neighbors, close it out."
+   "intro": "Pick-and-mix by the pound from the shops that import it, and the sweets Sweden only sells at Christmas. He doesn’t eat licorice, which in Sweden takes some care, so the cards say where to steer around it. Denmark and Finland, the neighbors, close it out."
   },
-  "scent": {
-   "title": "Scent",
-   "intro": "A new fragrance already arrives every month, so there is no bottle of cologne here. Instead there are single raw materials to learn what he is smelling, a perfume house’s worst sellers, books on how smell works, and incense and a candle for the room."
+  "monthly": {
+   "title": "One a month",
+   "intro": "His Scentbird subscription sends a perfume he wouldn’t have picked, and over a year he learns what he likes. These do the same for typefaces, chocolate, pencils, coffee and magazines."
   },
   "klein": {
    "title": "Klein, both kinds",
-   "intro": "The Klein shirt suggested by name is made to order, so order it early. After it come Klein tools he doesn’t own yet, a German maker and a Japanese one a Klein owner would like, and Klein bottles, the one-sided surface, in glass and in knitted wool from Cliff Stoll."
+   "intro": "Knipex leads, then a Japanese screw extractor, a small Wera ratchet and Swiss hex keys, then the Klein tools he doesn’t own yet. The other Klein, Felix Klein’s one-sided bottle, comes in glass and in knitted wool from Cliff Stoll."
   }
  },
  "notes": {
-  "glomitt": "Fingers out while he types, a mitten again when he stops to read. These are the wool fingerless gloves suggested by name.",
+  "m33glove": "The gloves he asked for. His fingertips stay bare on the keys while the backs of his hands, which get cold first, stay covered all day.",
   "yutanpo": "Fill it from the kettle in the morning and it sits on his lap under the heated blanket. Nothing to plug in, and nothing to hum on a call.",
-  "wrist": "Gloves get in the way of a keyboard. These cover only the wrists, which rest on a cold desk edge all day, and leave every finger bare.",
-  "orovest": "The heated blanket, in a form that stays on when he stands up. It goes under a sweater, and nobody on the call needs to know.",
-  "sheepskin": "The chair is the thing he touches most all day, and in a cold room its back is cold too. This turns the whole seat into something warm to lean into.",
-  "booties": "Cold rooms are coldest at the floor. A sleeping-bag company makes these for nights in a tent, and they work the same way under a desk.",
-  "toasty": "Under the desk, his feet are the part of him the blanket over his shoulders never reaches. This footrest heats them from below.",
-  "mosen": "Laminate and glass desks pull heat out of a resting forearm. Wool felt doesn’t, and it gives the keyboard and mouse a quiet place to sit.",
-  "shetland": "He owns beanies already, so this is the better one: Shetland wool left undyed, the color of the sheep it came from.",
+  "longbottle": "Twice the length of the usual bottle, so the heat runs from one knee to the other. Fill it from the kettle before the first call of the day.",
+  "chocorua": "Merino keeps him warm without bulk, so it vanishes under a hoodie on camera. It is the layer that lets the heated blanket come off his shoulders now and then.",
+  "neckwrap": "Heat where the gaiter already sits, on the neck and the tops of the shoulders. It is heavy enough to stay put through a call.",
+  "sheepskin": "The chair is the thing he touches most all day, and in a cold room the chair is cold too. His is a Steelcase Leap, which is built to flex, so ask him to measure before buying.",
   "strova": "The ceramic lining is the point. Coffee stays hot through a long session and tastes like coffee instead of the inside of a thermos.",
   "carter": "Most travel mugs make him drink through a slot in the lid. This one comes apart into a cup, so he can smell the coffee while he drinks it.",
-  "yeti": "Sized for the second cup he would otherwise get up to pour, and it has a handle, so it behaves like a mug on a desk.",
-  "stelton": "A whole pot of coffee on the desk, poured with one hand, and fewer trips to a colder kitchen. The shape hasn’t changed since 1977.",
+  "stelton": "He doesn’t want one, and there is no room on his desk for it. It is here because it is a handsome thing, and Stelton has made it the same way for almost fifty years.",
   "glogg": "Glögg is Sweden’s hot spiced Christmas drink. This one is a syrup to mix with hot water for the afternoon after the coffee, and it goes with the candy further down.",
   "trmnl": "Point it at last night’s scores from his own stats sites, the state of an agent run or the weather, and it shows them quietly. E-ink doesn’t glow, so it never competes with the ultrawide.",
   "tc001": "Scores can scroll across this strip of glowing pixels, or the word DONE when an agent finishes. He will enjoy the part where he has to program it.",
-  "d200h": "Agents stop to ask permission all day. Each of these keys shows its own small picture and runs whatever he binds to it, so yes, no and try again become things he can press.",
+  "busybar": "A strip of pixels wide enough for a short sentence. Out of the box it tells the kids he is on a call. With a script, it can say what the agents are up to instead.",
+  "towerlight": "The light that sits on top of a machine on a factory floor, sized for a desk. Green when the tests pass, red when they don’t, and the buzzer for when he has stepped away.",
+  "switchbot": "It does one thing, which is push a button, and it will push any button he can stick it next to. Most people put it on a light switch. He will not stop at the light switch.",
+  "pixoo": "The pixel clock’s bigger cousin. A 64-pixel square has room for a bar chart of the week’s scores or a tiny team logo, where the clock only has room for a scrolling line.",
+  "m5dial": "A knob on the desk that means whatever he decides. Turn it to scroll through Saturday’s games, press it to let an agent go ahead with what it wants to do next.",
+  "cardputer": "A keyboard too small to type fast on and a screen too small to scroll the news on. It fits in a jacket pocket, and he will find out what it is for.",
   "top": "Agents take a minute to finish a task. This is a heavy, well-made thing to spin while he waits, and it outlasts most of the waits.",
   "grime": "Each color beats another more often than not, and the chain loops back on itself, so no die is best. Let a guest pick first, then pick the one that beats it.",
   "spectre": "In 2023 a hobbyist and three mathematicians found one tile shape that covers a floor and never repeats, a question open since the 1960s. It is also a warm hoodie for a cold office.",
@@ -101,31 +104,27 @@
   "quantatee": "Quanta gives its writing away, so there is no subscription to buy him. A shirt from the podcast he already listens to is the closest thing.",
   "wip": "Long, carefully argued essays on how science and building actually happen, in a magazine he can read with the monitor off.",
   "asterisk": "Its writers think in forecasts and base rates, the same habit of mind behind every sports stats site he builds.",
-  "capsule": "He already gets the new issues in print. This box goes backwards: real old ones, dates chosen by the paper, so each one opens on a different year.",
   "sportsteam": "The Onion’s store sells a hoodie that roots for no team in particular. He builds stats sites for all of them.",
   "mcsweeneys": "Every issue of this literary quarterly arrives in a different shape, which turns the mailbox into an event four times a year.",
   "fence": "London does satire too. This British magazine of jokes and gossip shows an Onion reader how it is done over there.",
   "dg": "The deliberately slow magazine: it waits until a story has finished happening before it writes about it. Its charts get whole pages, which a man who makes charts will notice.",
   "q2600": "Written by people who enjoy breaking systems, about how they break. He spends his days telling software what to do, so he gets to read it from the other side.",
   "onionstory": "The Onion started as a free student paper in Madison, Wisconsin. This is how it got from there to his mailbox, told by an editor who was there.",
-  "vdqi": "Edward Tufte publishes his own books so nothing comes between the charts and the page. This is the copy suggested by name, the book that made “chartjunk” a word.",
+  "vdqi": "Edward Tufte publishes his own books so nothing comes between the charts and the page. This is the one he asked for, the book that made “chartjunk” a word.",
   "tufte5": "If he already owns one, the rest still have somewhere to go: Envisioning Information, Visual Explanations, Beautiful Evidence and Seeing With Fresh Eyes fill out the shelf.",
   "minard": "Tufte called this about the best statistical graphic ever drawn: Napoleon’s army, a wide band on the way to Moscow and a thin black line on the way home.",
   "cyclogram": "A Soviet cosmonaut kept his diary in orbit as hand-drawn charts instead of words. It is the work of a man with time on his hands, and it needs a long wall.",
+  "naismith": "Kirk Goldsberry made his name drawing NBA shot charts. Here he drew a whole sport’s history as a park map, to frame over the desk where the stats sites get built.",
+  "espn": "A doorstop of a reference book for a man who builds college football sites. When two websites disagree about a 1950s season, it casts the third vote, and it never returns a 404.",
+  "hiddengame": "Pete Palmer and John Thorn wrote The Hidden Game of Baseball, then joined the football historian Bob Carroll on this. Their idea that every spot on the field is worth some number of points still runs under modern football stats.",
   "nightingale": "Florence Nightingale’s rose diagrams showed the British army that its soldiers in Crimea were dying more of disease than of wounds, and they changed how hospitals were run.",
   "dubois": "Du Bois and his Atlanta University students drew these charts of Black American life for Paris in 1900. The colors and shapes look like they were designed last year.",
   "minardsys": "Everyone knows Minard for one map of a retreat. He drew dozens of others, mostly of freight and goods moving across Europe, and they are just as strange and just as clear.",
-  "naismith": "Kirk Goldsberry made his name drawing NBA shot charts. Here he drew a whole sport’s history as a park map, to frame over the desk where the stats sites get built.",
   "hoopatlas": "Goldsberry draws the league as maps of where shots come from. A good book to leave open beside a stats site in progress.",
-  "strathof": "Strat-O-Matic has been playing baseball with dice since the 1960s, and every card is a player’s numbers turned into odds. He will read the cards before he plays.",
-  "halfliner": "Keeping score by hand is where baseball statistics started. This gives him half a season of blank boxes and a reason to sharpen the pencils further down.",
-  "victory": "Huge pages, few words and almost no numbers. It is the opposite of a stats site, which makes it a good thing to leave on the coffee table.",
   "iwt": "After Tufte, he will want to make something of his own. RJ Andrews wrote the working guide for that evening, and it reads like a sketchbook.",
-  "lumograph": "The pencils suggested by name. They come loose, a dozen of the same soft grade, which suits a mug on the desk better than a tin would.",
+  "lumograph": "The pencils he asked for. They come loose, a dozen of the same soft grade, which suits a mug on the desk better than a tin would.",
   "flight": "Japan’s two big pencil makers have been competing with Staedtler for decades. Three of each, laid next to the Lumographs, lets him decide who is right.",
   "angel5": "A crank sharpener built like a small machine tool. Soft 2B pencils go dull fast, and this one brings them back in a few turns.",
-  "leadholder": "Architects drew with one of these before computers: a clutch that grips a thick stick of graphite. It costs less than a fancy coffee.",
-  "monozero": "An eraser shaped like a pen, with a tip narrow enough to take out one wrong mark on a chart and leave the next one alone.",
   "graphpaper": "Tufte’s own graph paper, with a grid faint enough to disappear under the drawing. Sketch the chart here first, then build it.",
   "r8": "After a kettlebell day the floor is a long way down. This works on his legs from a chair, and it squeezes where the foam roller only presses.",
   "armaid": "Swings wear out the grip, and a day at the keyboard finishes the job. A floor roller can’t reach a forearm, and this does it while he sits at the desk.",
@@ -139,54 +138,40 @@
   "footroller": "Feet go stiff under a desk too. This stays down there and gets rolled under one foot while someone else on the call is talking.",
   "lacrosse": "A big roller rides over the small knots. A hard ball against a wall goes into them, and five means one in every room.",
   "psorite": "The psoas runs deep through the hip, and hours in a chair tighten it. A foam roller can’t get anywhere near it. This shape can.",
-  "bos": "The 16 kg competition bell suggested by name, from a maker that says how close to 16 kg each one actually comes out.",
+  "bos": "The 16 kg competition bell he asked for, from a maker that says how close to 16 kg each one actually comes out.",
   "titan": "The same hollow casting for less money. A competition bell is the same size at every weight, so when he moves up, his grip and his rack stay the same.",
   "kbusa": "The oldest name of the three, and the only one with shipping folded in, which on a box this heavy matters more than it would on a book.",
-  "coc": "Grip is what gives out first on a long set of swings. This is the standard gripper for training it, and it fits in a desk drawer.",
-  "bellguard": "In the rack position the bell sits on the back of the forearm, and the bruise is the first thing he feels the next morning. These pad that spot.",
-  "gymboss": "His phone can stay in another room during the workout. This counts work and rest for him, and it clips on.",
-  "scl5": "Five pounds of pick-and-mix, packed in Sweden in the nine kinds the giver chooses. Pick a few sour, a few salty and one nobody has heard of.",
+  "chalk": "A sweaty palm is how a kettlebell ends up somewhere it shouldn’t. A squirt before a set of swings keeps his grip, and it washes off before the next call.",
+  "scl5": "Five pounds of pick-and-mix, packed in Sweden in the nine kinds the giver chooses. Pick a few sour, a few fruity and one nobody has heard of.",
   "sockerbit": "Three bags and a tin from a pick-and-mix shop in New York. Because it ships from inside the US, it is the one to order last.",
   "bonbon": "A shop in New York picks the candy, so the giver doesn’t have to. Two pounds keeps a desk drawer full well into January.",
-  "sweetish": "It ships fast from Pennsylvania, so this is the box to buy in a hurry. Tilt the mixes toward salty licorice if he already likes it.",
+  "sweetish": "It ships fast from Pennsylvania, so this is the box to buy in a hurry. Lean the four mixes sour, since salty in Sweden usually means licorice.",
   "sclxmas": "Some Swedish sweets only appear in December. This platter collects them, so he can eat what a Swedish child eats on Christmas Eve.",
-  "sclplat": "Salmiak, the salty licorice of the Nordic countries, is an acquired taste. This platter is the course, with a final exam at the far end.",
   "aladdin": "Sweden’s December box of assorted chocolates, the one families put out with the coffee. It goes with the glögg further up the page.",
-  "kolsvart": "Smoked licorice is a strange idea that works. These come from a small maker in Malmö, for after he has climbed the licorice ladder and wants somewhere new to go.",
   "polkagris": "Amalia Eriksson, a widow in Gränna, invented this pulled stick candy to support herself. The town still makes it by hand.",
   "wally": "Denmark is next door to Sweden and takes its wine gums just as seriously. Pick the strangest cube for him and a safe one for anyone who visits.",
-  "jar": "Somewhere for the pick-and-mix to live once the bag is open, and a striped, cheerful thing on a desk that is mostly cables.",
-  "omnom": "Iceland eats its licorice with chocolate the way Sweden eats it with salt. This Reykjavík bar does both, and it fits in a stocking.",
-  "worst": "Imaginary Authors sells its least popular scents as a set. Someone who smells a new fragrance every month has the nose for the oddballs.",
-  "noteskit": "Every month’s perfume is written in these: single materials he can smell one at a time until he can pick them out of the next bottle that arrives.",
-  "secret": "Luca Turin argues that the nose reads molecular vibrations, and he writes about perfume with the bite of a critic, which he also is.",
-  "nosedive": "The man who explained the chemistry of cooking does the same for smell. It is a thick book to dip into each time a new bottle arrives.",
-  "shoyeido8": "Shoyeido has made incense in Kyoto since 1705. Eight kinds gives the office a new smell every week, on top of the one he wears.",
-  "chipheater": "Japanese incense ceremonies scent a room by warming wood, and this small electric plate does the same. Nothing burns, so it can run through a whole afternoon of calls.",
-  "sumi": "Incense that smells of the ink a calligrapher grinds on a stone. It belongs on the same desk as the pencils and the graph paper.",
-  "paperback": "A used bookshop, bottled. One spray on the new Tufte and it smells like he found it in a basement in 1985.",
-  "iacandle": "Lit on the desk while it snows outside, it makes a shut-up winter office smell like a hike he isn’t taking.",
-  "smoker": "Wood turners in Germany’s Erzgebirge have made these little smoking houses for Christmas for generations. Put a lit cone inside and the house looks lived in.",
-  "wheel": "A chart, for a man who likes charts, about the thing that arrives every month. It sorts what he smells into families so he can name it.",
-  "ainttee": "The Klein shirt suggested by name. The slogan on the back says what he would say about his toolboxes, and the store prints it after the order comes in.",
-  "k87": "Carhartt’s heavyweight pocket tee with the Klein logo on it: a second Klein shirt, thicker, for a colder room.",
-  "kleinhat": "Cliff Stoll, who caught a spy through a 75-cent accounting error in The Cuckoo’s Egg, sells Klein bottles knitted as hats. It is warm, it is mathematics, and the scarf matches.",
+  "bubsmix": "BUBS makes the soft foam candy that Swedish kids fish out of the pick-and-mix first. Half a pound is a taste, small enough to tuck in with another order.",
+  "geisha": "Fazer is Finland’s big candy maker, and Geisha has been one of its boxes since the 1960s. It sits next to the Swedish things here the way Finland sits next to Sweden.",
+  "fontclub": "He builds websites, and every month a new typeface turns up that he is allowed to put on one. David Jonathan Ross draws them himself, so some months are odd and some are the one he keeps.",
+  "raaka": "Raaka makes its chocolate from unroasted cacao, which tastes brighter and fruitier than most bars. Three months is enough to learn which of the experiments he wants again.",
+  "bwvol": "The Blackwing 602 was the pencil John Steinbeck wrote with. The modern company sends a new set every quarter, so his 2B Lumographs get competition he didn’t choose.",
+  "trade": "Coffee for the mug up the page, from roasters he has never heard of. Rating each bag is the part he will like best: three months of data on his own taste.",
+  "stack": "Most independent magazines never reach a newsstand near him. Stack picks one each month and he reads whatever arrives, including the ones about things he would have scrolled past.",
+  "plierswrench": "It grips a nut flat on both sides instead of biting it, and adjusts to any size. Once he uses it, the wrench drawer starts to look crowded.",
+  "cobraxs": "Adjustable pliers small enough for a desk drawer that still grip like the big ones. Knipex is the German name a Klein owner tends to buy next.",
+  "knipexxs": "The same parallel jaws as the big pliers wrench, at four inches. That is the size that rides along in a jacket for the bike, the faucet and the scooter with the loose handlebar.",
+  "pz58": "Every house has one ruined screw that no driver will turn. These grab it from the side, by what is left of the head, and back it out. Engineer is the Japanese company that made the type famous.",
+  "zyklop": "Wera is the other German name, after Knipex, that people who like tools end up owning. This is its smallest ratchet, for turning a screw in short clicks where a whole hand can’t turn.",
+  "pbswiss": "PB Swiss has made hand tools in the Emmental since 1878. These are the hex keys he would buy for himself if a hex key were something a man bought for himself.",
   "kleinbottle": "Felix Klein described this shape in 1882: a bottle whose inside is its outside. It is the other Klein, for the shelf next to the toolboxes.",
-  "opener": "Klein Tools makes a bottle opener. Set it next to the glass Klein bottle and let him notice on his own.",
+  "kleinhat": "Cliff Stoll, who caught a spy through a 75-cent accounting error in The Cuckoo’s Egg, sells Klein bottles knitted as hats. The scarf will fit him. The hat is one size, and his head is not.",
   "canvas4": "Four pouches for the loose things that don’t fit a MODbox: spare bits, chargers, cables and the thing with no other home.",
   "leatherbag": "The zip pouch in leather, for the screwdriver set that travels in a backpack. Leather like this looks better in ten years than it does today.",
   "scissors": "Of everything in this section, the tool he will reach for most, mostly on packages and the plastic they come in.",
   "ir1": "Point it around a cold office and it gives a number for every surface. He will find out which wall is the problem and probably chart it.",
   "thermal": "Drafts show up on his phone screen as streaks of cold color. It is the expensive answer to why his feet are always cold.",
-  "mag2": "Small screws fall into carpet. This little block fixes that for every driver he owns, the precision set included, for about the price of lunch.",
-  "level": "For hanging the Minard poster straight. Afterwards it sticks to the side of a MODbox until the next picture goes up.",
-  "toolbag": "His tools live in hard MODboxes. This is the canvas bag for the handful he carries from room to room.",
-  "kbeanie": "He wears a beanie on calls already. This one is Klein’s heavy knit, so the logo makes it onto the camera too.",
-  "coasters": "For the mug on the desk. The Klein stamp on cowhide is a small thing he will see every time he puts the coffee down.",
-  "cobraxs": "Adjustable pliers small enough for a desk drawer that still grip like the big ones. Knipex is the German name a Klein owner tends to buy next.",
-  "plierswrench": "It grips a nut flat on both sides instead of biting it, and adjusts to any size. Once he uses it, the wrench drawer starts to look crowded.",
-  "vessel": "His Klein drivers are long and straight. Vessel, a Japanese maker since 1916, went the other way, with a ball of a handle that fills the hand."
+  "toolbag": "He already has a Klein tool bag. He likes this one anyway, so it stays, for the handful of tools that travel from room to room."
  },
  "footer": "A personal page, not affiliated with any shop and with no affiliate links, checked November 28, 2026.",
- "index_note": "A friend of mine spends the winter at his desk in a beanie, a neck gaiter and a heated blanket, and he is hard to shop for. I wanted ideas he wouldn’t see coming, with the few things I knew he wanted mixed in."
+ "index_note": "This one is my own Christmas list. I had an agent build it from a description of me, in a fresh context so it wouldn’t zero in on everything it already knew about me. Then I struck what I had or didn’t want, and it found replacements."
 }
