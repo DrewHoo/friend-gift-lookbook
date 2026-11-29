@@ -4,7 +4,7 @@
 // named: true = a thing the brief asked for by name
 const SECS = ["warm", "cup", "desk", "synth", "read", "charts", "pencil", "sore", "candy", "monthly", "klein"];
 const TOP = [];
-const BOUGHT = [];
+const BOUGHT = ["quantatee", "scissors"];
 
 const ITEMS = [
  {"id": "m33glove", "brand": "Minus33", "name": "Lightweight merino fingerless gloves", "url": "https://minus33.com/products/merino-wool-fingerless-gloves", "via": "Minus33", "price": 19.99, "short": "Merino fingerless gloves", "variant": "XL · thin knit, no leather, no mitten cap", "specs": ["Merino wool liner weight", "XL in stock in six colors"], "flags": [], "imgs": ["https://cdn.shopify.com/s/files/1/0289/3129/3321/files/fingerless_wool_glove_liner_winter_merino_glove_hunting_archery6610-R2-NV.jpg", "https://cdn.shopify.com/s/files/1/0289/3129/3321/files/fingerless_wool_glove_liner_winter_merino_glove_hunting_archery6610-R2-OD.jpg", "https://cdn.shopify.com/s/files/1/0289/3129/3321/files/fingerless_wool_glove_liner_winter_merino_glove_hunting_archery6610-R2-AG.jpg"], "named": true, "sec": "warm", "rank": 1},
